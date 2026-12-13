@@ -26,6 +26,8 @@ Compares two approaches on CIFAR-10 (10 classes, 32x32 RGB images; 37,500 train 
 | CNN from scratch (3 conv blocks with BatchNorm and Dropout, 20 epochs) | 79.67% |
 | Xception (ImageNet weights, frozen base, 5 epochs) | 76.25% |
 
+![Comparison of the two models](cifar_comparison.png)
+
 The transfer-learning model was trained for only 5 epochs with a frozen base, so this comparison does not show that one approach is better in general.
 
 ![CNN training curves](cifar_scratch_curves.png)
